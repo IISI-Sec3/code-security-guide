@@ -122,7 +122,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <h3>滲透測試可以用 AI 嗎？</h3>
 <p>可以輔助，但目前還不能取代由人負責的正式滲透測試。本頁以 Claude 與 Codex 為主；XBOW、NodeZero 等自主式滲透測試平台需另外採購，不在本頁範圍。</p>
 <div class="scroll"><table class="stack"><thead><tr><th>選項</th><th>是什麼</th><th>限制</th></tr></thead><tbody>
-<tr><td>Claude ＋ CVP Red Team Access</td><td>通過 Anthropic 審核後，可以用 Claude 協助經授權的滲透測試與紅隊演練</td><td>只限組織申請，審核約數週；只能測組織有權測試的系統；細節見頁尾附錄</td></tr>
+<tr><td>Claude ＋ CVP Red Team Access</td><td>通過 Anthropic 審核後，可以用 Claude 協助經授權的滲透測試與紅隊演練</td><td>只限 Claude Enterprise 或 Claude Console 的組織申請，Team 方案不能申請這一級；審核約數週；只能測組織有權測試的系統；細節見頁尾附錄</td></tr>
 <tr><td>Codex ＋ Trusted Access for Cyber</td><td>OpenAI 的對應做法：通過審核後，可以用於經授權的滲透測試、紅隊演練與漏洞利用驗證</td><td>需審核，不會自動核准；滲透測試這類高風險工作屬於 GPT-5.5-Cyber 等級，目前限量開放；只能測自己擁有或明確取得授權的系統</td></tr>
 <tr><td>我們現在就能做的</td><td>開發時用 Claude Security／Codex Security 從原始碼找出打得進去的路徑；ZAP、OpenVAS 的掃描結果交給 AI 整理與排序</td><td>不需要 CVP；正式滲透測試仍由合格人員或廠商執行，事先取得書面授權</td></tr>
 </tbody></table></div>
@@ -165,7 +165,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <figure class="f"><div class="fig"><svg viewBox="0 0 760 394" role="img" aria-label="CVP 的定位：放寬安全機制的使用資格，不是工具"><defs><marker id="m7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker><marker id="m7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="aha"/></marker></defs><rect x="16" y="140" width="150" height="64" rx="10" class="b"/><text x="91.0" y="176.0" text-anchor="middle" class="h">資安請求</text><rect x="214" y="124" width="200" height="96" rx="10" class="d"/><text x="314.0" y="167.0" text-anchor="middle" class="h w">Claude 的安全機制</text><text x="314.0" y="187.0" text-anchor="middle" class="s w">自動攔截高風險請求</text><path d="M166 172H210" class="ln" marker-end="url(#m7)"/><rect x="470" y="30" width="274" height="70" rx="10" class="b"/><text x="607.0" y="60.0" text-anchor="middle" class="h">一般開發與防守工作</text><text x="607.0" y="80.0" text-anchor="middle" class="s">例：掃描自己的程式</text><rect x="470" y="138" width="274" height="70" rx="10" class="a"/><text x="607.0" y="168.0" text-anchor="middle" class="h">進攻型資安工作</text><text x="607.0" y="188.0" text-anchor="middle" class="s">例：利用漏洞、滲透</text><path d="M414 150L466 70" class="ln" marker-end="url(#m7)"/><path d="M414 186L466 186" class="lna" marker-end="url(#m7a)"/><text x="440" y="96" text-anchor="end" class="s">通過</text><path d="M432 178L448 194M448 178L432 194" class="x"/><text x="16" y="262" text-anchor="start" class="h">申請 CVP 後，依用途分級放寬：</text><rect x="16" y="280" width="232" height="70" rx="10" class="b"/><text x="132.0" y="310.0" text-anchor="middle" class="h">防禦級</text><text x="132.0" y="330.0" text-anchor="middle" class="s">驗證自己維運系統的漏洞</text><rect x="264" y="280" width="232" height="70" rx="10" class="a"/><text x="380.0" y="310.0" text-anchor="middle" class="h">紅隊級</text><text x="380.0" y="330.0" text-anchor="middle" class="s">經授權的滲透測試、紅隊演練</text><rect x="512" y="280" width="232" height="70" rx="10" class="b"/><text x="628.0" y="310.0" text-anchor="middle" class="h">專業級</text><text x="628.0" y="330.0" text-anchor="middle" class="s">關鍵基礎設施紅隊，少數組織</text><text x="380" y="380" text-anchor="middle" class="s">外掛是工具；CVP 是放寬限制的使用資格，兩者用途不同</text></svg></div><figcaption>Claude 會自動攔截看起來像攻擊的請求。開發團隊掃描自己的程式通常不會受影響；資安團隊要做滲透測試時，才需要申請 CVP，依用途分三級放寬。</figcaption></figure>
 <div class="g2">
 <div class="card"><h4>開發團隊：通常不需要</h4><p>用外掛掃描自己的程式碼屬於防守型工作，一般不會被擋。遇到「safeguards flagged」的訊息時，外掛會自動改用其他模型重跑。</p></div>
-<div class="card hot"><h4>資安團隊：做滲透測試時再申請</h4><p>滲透測試申請紅隊級（Red Team Access），只限組織，審核約數週，期間會先給防禦級；只能用在組織有權測試的系統。參加者必須開啟資料保留，申請前要對照 ISMS；Team 方案的申請方式請先洽 Anthropic 業務窗口。</p></div>
+<div class="card hot"><h4>資安團隊：做滲透測試時再申請</h4><p>滲透測試須申請紅隊級（Red Team Access），只限組織，且須由 Claude Enterprise 或 Claude Console 的組織申請；審核約數週，期間符合條件者可先取得防禦級。<strong>Team 方案只能申請防禦級（Defense Access）</strong>，由組織的 Owner 到 <a href="https://portal.anthropic.com/programs">Anthropic 驗證入口網站</a>申請，核准後套用到所有使用者。只能用在組織有權測試的系統；參加者必須開啟資料保留，申請前要對照 ISMS。</p></div>
 </div>
 <div class="card"><h4>Codex 的對應做法：Trusted Access for Cyber</h4><p>OpenAI 也採審核制：一般資安工作用 GPT-5.5 搭配 Trusted Access；滲透測試、紅隊演練這類高風險工作屬於 GPT-5.5-Cyber 等級，目前限量開放。同樣只能測自己擁有或明確取得授權的系統。</p></div>
 </div></section><footer class="band alt" id="src"><div class="in">
@@ -185,7 +185,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <li><a href="https://community.owasp.org/Source_Code_Analysis_Tools">OWASP：Source Code Analysis Tools（源碼掃描工具選型指南，附 NIST 工具清單連結）</a></li>
 <li><a href="https://community.owasp.org/Vulnerability_Scanning_Tools">OWASP：Vulnerability Scanning Tools（網站弱點掃描工具說明與評測資源）</a></li>
 </ul>
-<p class="sample">內容依 2026 年 12 月 14 日查閱的官方文件與法規整理。外掛、CVP 與 Trusted Access 仍可能調整；公司工具以實際設定為準；法規要求請以最新公告及各案契約為準。</p>
+<p class="sample">內容依 2026 年 12 月 14 日查閱的官方文件與法規整理。CVP 申請方式依 2026 年 12 月 29 日查閱的官方說明更新。外掛、CVP 與 Trusted Access 仍可能調整；公司工具以實際設定為準；法規要求請以最新公告及各案契約為準。</p>
 </div></footer>
 <script>{
 for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
