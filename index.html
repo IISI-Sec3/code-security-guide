@@ -198,16 +198,16 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <h3>三個等級的差別</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>等級</th><th>可以做什麼</th><th>誰能申請</th><th>審查時間（官方目標）</th></tr></thead><tbody>
 <tr><td data-l="等級">防禦級<br>Defense Access</td><td data-l="可以做什麼">弱點驗證、惡意程式分析、資安事件處理</td><td data-l="誰能申請">個人或組織；Team、Enterprise、Console 都可以</td><td data-l="審查時間（官方目標）">2 天</td></tr>
-<tr><td data-l="等級">紅隊級<br>Red Team Access</td><td data-l="可以做什麼">經授權的滲透測試、紅隊演練</td><td data-l="誰能申請">只限組織，且要用 Enterprise 或 Console；對象是滲透測試公司或專責的內部紅隊</td><td data-l="審查時間（官方目標）">2 週，目前因申請量大而較久</td></tr>
+<tr><td data-l="等級">紅隊級<br>Red Team Access</td><td data-l="可以做什麼">經授權的滲透測試、紅隊演練</td><td data-l="誰能申請">只限組織，且要用 Enterprise 或 Console；對象是滲透測試公司，或以攻擊測試為核心工作的內部紅隊</td><td data-l="審查時間（官方目標）">2 週，目前因申請量大而較久</td></tr>
 <tr><td data-l="等級">專業級<br>Specialized Access</td><td data-l="可以做什麼">關鍵基礎設施的授權滲透測試與紅隊演練</td><td data-l="誰能申請">只限組織，且要用 Enterprise 或 Console；會和美國政府共同審查</td><td data-l="審查時間（官方目標）">沒有固定時間</td></tr>
 </tbody></table></div>
 <h3>申請前要知道的五件事</h3>
 <ul>
-<li><strong>一個組織只送一份：</strong>由組織的 Owner 到 <a href="https://portal.anthropic.com/programs">Anthropic 驗證入口網站</a>申請，同仁不要各自送件。</li>
-<li><strong>Team 方案會套用到所有使用者：</strong>不能只開給部分同仁。</li>
-<li><strong>預設只能用在公司自己的系統：</strong>要用來替客戶（機關）的系統服務，必須另外申請核准。</li>
+<li><strong>一個組織只送一份：</strong>到 <a href="https://portal.anthropic.com/programs">Anthropic 驗證入口網站</a>申請，Claude 帳號（Team、Enterprise）由 Owner 送件，Console 由 Admin 送件，同仁不要各自申請。Claude 帳號和 Console 是不同組織，核准不能互通。</li>
+<li><strong>Team 方案會套用到所有使用者：</strong>不能只開給部分同仁；只想開給指定的人，要用 Enterprise 或 Console 申請。</li>
+<li><strong>預設只能用在公司自己的系統：</strong>要用來替客戶（機關）的系統服務，必須另外向 Anthropic 申請核准；另外也要取得機關同意，並對照合約。</li>
 <li><strong>必須開啟資料保留：</strong>申請前要先和 ISMS 窗口確認。</li>
-<li><strong>帳號安全要先達標：</strong>要有多因素驗證（MFA），API 金鑰至少每 7 天更換一次。2027 年 2 月 28 日起會更嚴格，要改用防網路釣魚的 MFA，也不能再用長期有效的金鑰。</li>
+<li><strong>帳號安全要先達標：</strong>要有多因素驗證（MFA），API 金鑰至少每 7 天更換一次。2027 年 2 月 28 日起會更嚴格，要改用安全金鑰、passkey 或智慧卡，<strong>簡訊、電子郵件和驗證器 App 的驗證碼都不算</strong>，也不能用電子郵件連結登入，不能再用長期有效的金鑰；沒達標會關閉 CVP 權限。</li>
 </ul>
 <div class="card"><h4>Codex 的對應做法：Trusted Access for Cyber</h4><p>OpenAI 也採審核制：一般資安工作用 GPT-5.5 搭配 Trusted Access；滲透測試、紅隊演練這類高風險工作屬於 GPT-5.5-Cyber 等級，目前限量開放。同樣只能測自己擁有或明確取得授權的系統。</p></div>
 </div></section><footer class="band alt" id="src"><div class="in">
@@ -219,6 +219,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <li><a href="https://learn.chatgpt.com/docs/security/plugin/scans">Codex Security 外掛：執行掃描</a></li>
 <li><a href="https://anthropic.com/news/cyber-verification-program">Anthropic：Expanding the Cyber Verification Program</a></li>
 <li><a href="https://support.claude.com/en/articles/14604842-cyber-verification-program">Cyber Verification Program 說明中心</a></li>
+<li><a href="https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements">Cyber Verification Program 資安要求</a></li>
 <li><a href="https://help.openai.com/en/articles/20001258">OpenAI：Trusted Access for Cyber</a></li>
 <li><a href="https://support.claude.com/en/articles/9267385">Claude 商業方案的資料處理說明</a></li>
 <li><a href="https://docs.gitlab.com/user/application_security/sast/analyzers/">GitLab：SAST analyzers</a></li>
