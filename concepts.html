@@ -43,7 +43,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut)}.stack td:empty{display:none}}
 </style></head><body>
 <header class="band hero"><div class="in">
-<div class="kick">國土三組 AI 工作推動｜程式資安｜觀念篇</div>
+<div class="kick">國土三組 AI 工作推動｜程式資安｜觀念入門</div>
 <h1>程式資安觀念入門</h1>
 <p>建議閱讀順序：先看<a href="index.html">程式資安整合總覽</a>掌握全貌，再讀這一頁，最後翻開自己工具的操作手冊。這一頁不需要看懂程式，花二十分鐘搞懂資安在保護什麼、上線前要問自己哪五個問題；時間有限的開發同仁，也可以直接從這一頁開始。</p>
 <figure class="f"><div class="fig"><svg viewBox="0 0 760 244" role="img" aria-label="先搞懂觀念、寫成威脅模型，再依工具看操作手冊"><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker><marker id="m1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="aha"/></marker></defs><rect x="16" y="70" width="210" height="100" rx="10" class="d"/><text x="121.0" y="106.0" text-anchor="middle" class="h w">1 搞懂觀念</text><text x="121.0" y="126.0" text-anchor="middle" class="s w">CIA、五個核心問題</text><text x="121.0" y="144.0" text-anchor="middle" class="s w">本頁</text><rect x="276" y="70" width="210" height="100" rx="10" class="a"/><text x="381.0" y="106.0" text-anchor="middle" class="h">2 寫成威脅模型</text><text x="381.0" y="126.0" text-anchor="middle" class="s">把五題的答案寫下來</text><text x="381.0" y="144.0" text-anchor="middle" class="s">本頁附範本</text><rect x="536" y="30" width="208" height="76" rx="10" class="b"/><text x="640.0" y="63.0" text-anchor="middle" class="h">3 Claude 操作手冊</text><text x="640.0" y="83.0" text-anchor="middle" class="s">Claude Code 外掛</text><rect x="536" y="134" width="208" height="76" rx="10" class="b"/><text x="640.0" y="167.0" text-anchor="middle" class="h">3 Codex 操作手冊</text><text x="640.0" y="187.0" text-anchor="middle" class="s">Codex Security 外掛</text><path d="M226 120H272" class="ln" marker-end="url(#m1)"/><path d="M486 112L532 72" class="ln" marker-end="url(#m1)"/><path d="M486 128L532 168" class="ln" marker-end="url(#m1)"/><text x="640" y="232" text-anchor="middle" class="s">依團隊使用的工具，二選一</text></svg></div><figcaption>這一頁負責前兩步。第三步依你使用的 AI 工具，分成 Claude 與 Codex 兩本操作手冊。</figcaption></figure>
@@ -172,7 +172,7 @@ footer{font-size:15px}footer li{margin-bottom:6px}
 <p>觀念到這裡就夠了。接下來依團隊使用的 AI 工具，照操作手冊一步一步做：從一次性的安裝設定，到每天寫程式、送 MR 前的檢查，再到看報告與修補。</p>
 <div class="g2">
 <a class="go" href="claude-manual.html"><h4>Claude 資安操作手冊</h4><p>Claude Code 的 Security guidance 與 Claude Security 兩個外掛。公司 Team 方案的同仁請看這本。</p><span>開啟手冊 →</span></a>
-<a class="go" href="codex-manual.html"><h4>Codex 資安操作手冊</h4><p>OpenAI 的 Codex Security 外掛，也就是影片介紹的工具。使用 ChatGPT／Codex 的團隊請看這本。</p><span>開啟手冊 →</span></a>
+<a class="go" href="codex-manual.html"><h4>Codex 資安操作手冊</h4><p>OpenAI 的 Codex Security 外掛。使用 ChatGPT／Codex 的團隊請看這本。</p><span>開啟手冊 →</span></a>
 </div>
 <div class="scroll"><table class="stack"><thead><tr><th>步驟</th><th>Claude</th><th>Codex</th></tr></thead><tbody>
 <tr><td>寫程式時自動檢查</td><td>Security guidance（裝好就自動執行）</td><td>沒有對應的自動檢查；可隨時請 Codex 檢查，或用 install-hook 在 commit 前掃描</td></tr>
